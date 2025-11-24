@@ -1,0 +1,25 @@
+body{
+    background-image: linear-gradient(to right , black , red);
+}
+
+h1{
+    text-align: center;
+    color: white;
+    box-shadow: 5px black;
+    animation: slideLR 5s ease-in-out infinite;
+}
+
+@keyframes slideLR {
+    0%   { background: translateX(black) ; }
+    50%  { color:black; }
+    100% { color: white; }
+}
+
+input{
+    width: 10px;
+    height: 5px;
+    position: absolute;
+    top: 7% ;
+    accent-color: gold;
+}
+

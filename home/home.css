@@ -1,0 +1,65 @@
+body{
+    background-image: linear-gradient(to right , black , red) ;
+    background-size: cover;
+}
+
+h1{
+    text-align: center;
+    color: white;
+    box-shadow: 5px black;
+    animation: slideLR 5s ease-in-out infinite;
+}
+
+@keyframes slideLR {
+    0%   { background: translateX(black) ; }
+    50%  { color:black; }
+    100% { color: white; }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav{
+  width: 100%;
+  padding: 1rem;
+  background: rgba(151, 144, 144, 0.6);
+  backdrop-filter: blur(10px);
+  color: rgba(94, 84, 84, 0.267);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky; 
+  top: 0;
+  z-index: 999;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: 0.7s;
+  box-shadow: 10px 15px 20px 25px black;
+  border-radius: 10px;
+}
+
+ul{
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  margin: 0 auto;
+}
+
+ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+  font-size: 20px;
+}
+
+ul li a:hover {
+  color: #FFD700;
+   scale:1.1;
+}
+
+nav:hover{
+    padding: 3rem;
+}
